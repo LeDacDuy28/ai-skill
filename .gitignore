@@ -1,7 +1,10 @@
 .DS_Store
 Thumbs.db
+*.log
+node_modules/
+.idea/
+.vscode/
 __pycache__/
 *.py[cod]
-node_modules/
 .env
 .gemini/
