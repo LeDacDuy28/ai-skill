@@ -1,0 +1,27 @@
+{
+  "mcpServers": {
+    "legacy-sse-bridge": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.example.com/sse"
+      ]
+    },
+    "legacy-sse-with-auth": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.example.com/sse",
+        "--transport",
+        "sse-only",
+        "--header",
+        "Authorization:${AUTH_HEADER}"
+      ],
+      "env": {
+        "AUTH_HEADER": "Bearer your-token-from-env"
+      }
+    }
+  }
+}

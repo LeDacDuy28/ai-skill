@@ -1,0 +1,38 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/path/to/workspace"
+      ],
+      "env": {
+        "LOG_LEVEL": "info"
+      }
+    },
+    "plugin-database": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/servers/db-server.js",
+        "--config",
+        "${PLUGIN_ROOT}/config/db.json"
+      ],
+      "env": {
+        "PLUGIN_DATA_DIR": "${PLUGIN_DATA}",
+        "DB_POOL_SIZE": "10"
+      }
+    },
+    "custom-python-tools": {
+      "command": "python",
+      "args": [
+        "-m",
+        "my_mcp_server"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1",
+        "LOG_LEVEL": "info"
+      }
+    }
+  }
+}

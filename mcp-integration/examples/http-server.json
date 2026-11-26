@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "remote-service": {
+      "url": "https://mcp.example.com/mcp"
+    },
+    "internal-api": {
+      "url": "https://api.internal.example.com/mcp"
+    }
+  }
+}
